@@ -28,7 +28,8 @@ To containerize my static website, I first created a `Dockerfile` in my project 
     The `Dockerfile` uses Nginx to serve my static website files.
 
 3. **Screenshot:**  
-   
+     https://github.com/siddheshmore12/Project-1-Part2/blob/8139c40a0fa57fee259578023767d84b6b0184ae/ProjectSS/Dockerfile.png
+
 
 
 ---
