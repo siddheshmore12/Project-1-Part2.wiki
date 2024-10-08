@@ -74,7 +74,7 @@ Before deploying the image on AWS, I tested it locally:
 2. Then, I opened my browser and went to `http://localhost:8080` to see the site in action.
 
 3. **Screenshot:**  
-   (Add a screenshot of the running site in the browser)
+     https://github.com/siddheshmore12/Project-1-Part2/blob/8139c40a0fa57fee259578023767d84b6b0184ae/ProjectSS/DockerImageBuild.png
 
 ---
 
@@ -93,7 +93,7 @@ Before deploying the image on AWS, I tested it locally:
     ```
 
 6. **Screenshot:**  
-   (Add screenshots of the EC2 instance setup and SSH connection here)
+      https://github.com/siddheshmore12/Project-1-Part2/blob/8139c40a0fa57fee259578023767d84b6b0184ae/ProjectSS/LaunchInstance.png
 
 ---
 
@@ -126,8 +126,8 @@ Once connected to my EC2 instance, I installed Docker as follows:
     ```
 
 5. **Screenshot:**  
-   (Add a screenshot of the Docker installation and service startup process)
-
+   https://github.com/siddheshmore12/Project-1-Part2/blob/a52e75c12b49d179230c597790864203979d18cf/ProjectSS/DockerInstallationonAWS.png
+    
 ---
 
 ## Step 5: Deploy Docker Container on EC2
@@ -149,8 +149,7 @@ To deploy my Docker container on EC2, I first needed to push my Docker image to 
     docker push my-dockerhub-username/my-static-site
     ```
 
-3. **Screenshot:**  
-   (Add a screenshot of the `docker push` process here)
+
 
 ### 5.2 Pull Docker Image on EC2
 
@@ -172,36 +171,8 @@ Next, I pulled the Docker image onto my EC2 instance:
 
     ```text
     http://ec2-public-ip
-    ```
+     
+     https://github.com/siddheshmore12/Project-1-Part2/blob/7242b253e8f439664a16b44af49b3f99195fd027/ProjectSS/Website.png
 
-4. **Screenshot:**  
-   (Add a screenshot of the website running at the EC2 public IP)
+   
 
----
-
-## Step 6: (Optional) Setting Up a Custom Domain
-
-For a more professional setup, I also configured a custom domain for my site:
-
-1. I purchased a domain and set up an A record pointing to the public IP of my EC2 instance.
-2. After the DNS changes propagated, I was able to access my website using my custom domain.
-
----
-
-## Conclusion
-
-That's it! I've successfully built a Docker image for my static website and deployed it on an AWS EC2 instance. Now my site is accessible to the public.
-
----
-
-## Troubleshooting
-
-- **Issue: Docker container is not accessible**  
-  Make sure the security group allows inbound traffic on port 80 (HTTP).
-  
-- **Issue: Docker image not found**  
-  Verify that the image was correctly pushed to Docker Hub by checking your Docker Hub repository.
-
----
-
-Feel free to modify or expand this guide to suit your needs.
