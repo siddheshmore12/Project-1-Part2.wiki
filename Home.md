@@ -176,4 +176,4 @@ Next, I pulled the Docker image onto my EC2 instance:
 
    
 Link to Youtube:
-https://youtu.be/uhdjmeeTTQs
+https://youtu.be/6S6uCMgairQ
