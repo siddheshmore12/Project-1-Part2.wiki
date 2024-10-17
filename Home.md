@@ -177,3 +177,6 @@ Next, I pulled the Docker image onto my EC2 instance:
    
 Link to Youtube:
 https://youtu.be/6S6uCMgairQ
+
+Link to URL:
+http://ec2-18-144-30-6.us-west-1.compute.amazonaws.com/
